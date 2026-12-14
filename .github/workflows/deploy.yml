@@ -30,8 +30,13 @@ jobs:
         with:
           node-version: 24
 
-      - name: Clone Quartz v5
-        run: git clone --depth 1 https://github.com/jackyzha0/quartz.git quartz-build
+      - name: Clone Quartz v5 (pinned)
+        env:
+          QUARTZ_REF: b3f999d60dded1997f651f7dd0fda29f3a4f6200
+        run: |
+          git init -q quartz-build
+          git -C quartz-build fetch --depth 1 https://github.com/jackyzha0/quartz.git "$QUARTZ_REF"
+          git -C quartz-build checkout -q FETCH_HEAD
 
       - name: Install dependencies
         working-directory: quartz-build
