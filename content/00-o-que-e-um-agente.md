@@ -230,9 +230,9 @@ e Apple Foundation Models.
 - [[react-pattern]] — o padrão que define o loop
 - [[state-memoria]] — memória de curto e longo prazo
 - [[loop-explicito-vs-abstraido]] — por que escrever o loop
-- [[benchmark-agent]] — o primeiro agente concreto do FounderLens
-- [[validation-auditor]] — exemplo de agente sem busca web
-- [[development-auditor]] — agente com só ferramentas de leitura
+- `benchmark-agent` — o primeiro agente concreto do FounderLens
+- `validation-auditor` — exemplo de agente sem busca web
+- `development-auditor` — agente com só ferramentas de leitura
 - [[MOC-agentes]] — mapa completo do grafo
 
 

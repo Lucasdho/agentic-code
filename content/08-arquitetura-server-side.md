@@ -597,8 +597,8 @@ passa contexto. O grafo de dependências completo. Entrada para a primeira seman
 - [[PLANO-DE-ESTUDOS]] — as três opções A/B/C que este doc fecha
 - [[05-google-adk-patterns]] — ADK que roda no Railway
 - [[04-crewai-patterns]] — CrewAI que roda no Railway
-- [[prompt-generator-squad]] — wave execution no Deliver
-- [[validation-auditor]] — o agente mais exigente do pipeline (precisa Sonnet)
+- `prompt-generator-squad` — wave execution no Deliver
+- `validation-auditor` — o agente mais exigente do pipeline (precisa Sonnet)
 - [[MOC-agentes]] — mapa completo
 
 ---

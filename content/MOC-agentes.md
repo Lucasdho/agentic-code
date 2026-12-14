@@ -30,6 +30,12 @@ aliases: [Mapa de Agentes, índice de conhecimento, hub]
 [[04-crewai-patterns]]      ✅
     ↓
 [[05-google-adk-patterns]]  ✅
+    ↓
+[[06-multica-openspec-map]] ✅
+    ↓
+[[08-arquitetura-server-side]] ✅   (inclui Apple Foundation Models)
+    ↓
+[[09-founderlens-agent-map]] ✅
 ```
 
 ---
@@ -57,26 +63,26 @@ Cada ideia fundamental tem sua própria nota. Estas são as mais importantes:
 
 ## Agentes do FounderLens
 
-Os agentes que vão existir no produto, com suas specs:
+Os agentes que vão existir no produto (detalhados no [[05-google-adk-patterns]] e no [[09-founderlens-agent-map]]):
 
 ```
 Double Diamond
 │
 ├── Discover
-│   └── [[benchmark-agent]]          ← pesquisa concorrentes
+│   └── benchmark-agent          ← pesquisa concorrentes
 │
 ├── Midpoint Audit
-│   ├── [[market-sizing-agent]]      ← TAM/SAM/SOM reais
-│   └── [[validation-auditor]]       ← score R-W-W
+│   ├── market-sizing-agent      ← TAM/SAM/SOM reais
+│   └── validation-auditor       ← score R-W-W
 │
 ├── Develop
 │   └── (agentes de spec — a definir)
 │
 ├── Dev Audit
-│   └── [[development-auditor]]      ← 3 lentes: coerência/testabilidade/completude
+│   └── development-auditor      ← 3 lentes: coerência/testabilidade/completude
 │
 └── Deliver
-    └── [[prompt-generator-squad]]   ← wave execution, cards por história
+    └── prompt-generator-squad   ← wave execution, cards por história
 ```
 
 ---
@@ -105,7 +111,7 @@ Começar por: Benchmark Agent — mais simples, valida infra, primeiro no pipeli
 ## Referências de produto e plataforma
 
 - [[06-multica-openspec-map]]   ✅ — competidores e padrões de produto
-- [[08-arquitetura-server-side]] ✅ — decisão fechada: Opção B + Apple FM on-device para UI
+- [[08-arquitetura-server-side]] ✅ — decisão: Apple FM primeiro, Claude como fallback
 - [[09-founderlens-agent-map]]  ✅ — mapa completo + ordem de implementação
 
 ---

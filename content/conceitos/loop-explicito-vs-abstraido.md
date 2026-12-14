@@ -87,4 +87,4 @@ Para um app de consumo em produção que você vai cobrar e melhorar: câmbio ma
 - [[max-iterations]] — o parâmetro que ambos compartilham
 - [[02-react-loop]] — o loop explícito na prática
 - [[03-langchain-patterns]] — AgentExecutor documentado
-- [[07-apple-foundation-models]] — LanguageModelSession da Apple
+- [[08-arquitetura-server-side]] — LanguageModelSession da Apple

@@ -74,4 +74,4 @@ entenda — não você, não o usuário, **o LLM** no contexto do agente:
 
 - [[01-function-calling]] — protocolo completo onde a descrição aparece
 - [[react-pattern]] — o Thought usa as descrições para decidir qual Action tomar
-- [[benchmark-agent]] — exemplo de descrição real do `busca_web`
+- `benchmark-agent` — exemplo de descrição real do `busca_web`

@@ -17,7 +17,7 @@ LangChain te deu o vocabulário. CrewAI te dá o **modelo mental que o FounderLe
 sem saber**: agentes com papéis definidos, tarefas com output esperado, e um orquestrador
 que decide a ordem.
 
-Releia a spec do [[prompt-generator-squad]]: "Orquestrador → múltiplos Prompt Writers
+Releia a spec do `prompt-generator-squad`: "Orquestrador → múltiplos Prompt Writers
 em paralelo, com dependency awareness". Isso é literalmente uma `Crew` com
 `Process.hierarchical` e tasks assíncronas. CrewAI formalizou o padrão que você
 desenhou intuitivamente — estudá-lo valida e refina a spec.
@@ -86,7 +86,7 @@ fica difícil iterar. Separado em três campos, você pode ajustar o ceticismo
 (backstory) sem tocar no critério de sucesso (goal).
 
 **Padrão a extrair:** mesmo sem CrewAI, estruture os system prompts dos agentes
-do FounderLens nesses três blocos. O [[validation-auditor]] tem role (auditor R-W-W),
+do FounderLens nesses três blocos. O `validation-auditor` tem role (auditor R-W-W),
 goal (score 0-100 + veredito) e backstory (rigoroso, fundamenta com fontes) —
 hoje implícitos, melhor explícitos.
 
@@ -128,7 +128,7 @@ para a fase seguinte. Com `expected_output` + `output_pydantic`, o resultado:
 2. É validado contra um schema Pydantic (código rejeita output malformado)
 3. Se a validação falha, o CrewAI re-prompta o agente automaticamente (retry — doc 02)
 
-**Padrão a extrair:** o JSON de output do [[validation-auditor]]
+**Padrão a extrair:** o JSON de output do `validation-auditor`
 (`score_total`, `dimensoes`, `veredicto`, `riscos`) deve existir em dois lugares:
 descrito no prompt (expected_output) e validado em código (schema). O `project_state.json`
 só aceita escrita de output que passou na validação — nunca avance fase com dados malformados.
@@ -167,7 +167,7 @@ audit_task = Task(
 
 `context` é o controle fino: em vez de "tudo que veio antes", a task declara
 exatamente de quais outputs depende. **Isso é o grafo de dependências do
-[[prompt-generator-squad]]** — cada card declara seus pré-requisitos.
+`prompt-generator-squad`** — cada card declara seus pré-requisitos.
 
 ---
 
@@ -214,7 +214,7 @@ orquestração. Isso significa:
 É o mesmo dilema do [[loop-explicito-vs-abstraido]], um nível acima: lá era
 o loop de UM agente abstraído; aqui é a **coordenação entre agentes** abstraída.
 
-**Decisão para o FounderLens:** o orquestrador do [[prompt-generator-squad]] NÃO
+**Decisão para o FounderLens:** o orquestrador do `prompt-generator-squad` NÃO
 deve ser um manager LLM. O grafo de dependências entre cards é conhecido de antemão
 (vem das specs do Develop) — não há decisão inteligente a tomar, só topological sort.
 Orquestração determinística em código; LLM só dentro de cada Prompt Writer.
@@ -290,8 +290,8 @@ Com delegação ativa, o agente ganha duas ferramentas implícitas:
 do próprio loop ReAct, decidir passar uma sub-tarefa para outro agente da crew.
 
 **Use com cautela.** Delegação é poderosa em domínios abertos, mas no FounderLens
-cada agente tem responsabilidade única por design ([[validation-auditor]] não
-pesquisa concorrentes; [[benchmark-agent]] não avalia rubrica). Delegação livre
+cada agente tem responsabilidade única por design (`validation-auditor` não
+pesquisa concorrentes; `benchmark-agent` não avalia rubrica). Delegação livre
 quebraria essa separação — um auditor que delega pesquisa para si mesmo via
 benchmark cria caminhos de execução imprevisíveis.
 
@@ -392,7 +392,7 @@ for wave in grafo_de_waves:
 2. Qual problema o `expected_output` resolve que a `description` sozinha não
    resolve? Como isso se conecta à validação do `project_state.json`?
 
-3. Por que o orquestrador do [[prompt-generator-squad]] não deve ser um
+3. Por que o orquestrador do `prompt-generator-squad` não deve ser um
    `Process.hierarchical` com manager LLM? Em que situação um manager LLM
    seria justificado?
 
@@ -419,8 +419,8 @@ para os auditores do FounderLens.
 - [[max-iterations]] — `max_iter` do Agent é o mesmo guardrail
 - [[tool-description-as-prompt]] — backstory é "description as prompt" para o próprio agente
 - [[callbacks]] — essencial para medir custo de execuções paralelas
-- [[prompt-generator-squad]] — a spec que este módulo valida e refina
-- [[validation-auditor]] — candidato a role/goal/backstory + output_pydantic
+- `prompt-generator-squad` — a spec que este módulo valida e refina
+- `validation-auditor` — candidato a role/goal/backstory + output_pydantic
 - [[MOC-agentes]] — mapa completo do grafo
 
 
