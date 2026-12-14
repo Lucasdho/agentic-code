@@ -10,7 +10,7 @@ Documentação do processo de aprendizado: do zero até arquitetura de produçã
 
 👉 **[Abrir o Knowledge Graph](https://lucasdho.github.io/agentic-code)**
 
-O site usa [Quartz v4](https://quartz.jzhao.xyz/) — renderiza wikilinks, grafo de conexões entre conceitos e backlinks automáticos.
+O site usa [Quartz 5](https://quartz.jzhao.xyz/) — renderiza wikilinks, grafo de conexões entre conceitos e backlinks automáticos.
 
 ## Módulos
 
@@ -41,5 +41,5 @@ content/
 
 - Notas em Markdown com YAML frontmatter
 - Wikilinks `[[note]]` entre conceitos
-- Gerado com [Quartz v4](https://quartz.jzhao.xyz/)
+- Gerado com [Quartz 5](https://quartz.jzhao.xyz/)
 - Deploy automático via GitHub Actions → GitHub Pages
