@@ -64,5 +64,5 @@ Custo por iteração varia por modelo:
 
 - [[react-pattern]] — o loop que o limite controla
 - [[callbacks]] — como monitorar iterações em tempo real
-- [[benchmark-agent]] — limite de 8 para o caso concreto
+- `benchmark-agent` — limite de 8 para o caso concreto
 - [[02-react-loop]] — implementação

@@ -87,6 +87,6 @@ em vez de guardar tudo bruto.
 ## Relacionado
 
 - [[react-pattern]] — o histórico é o que dá contexto ao ReAct
-- [[benchmark-agent]] — usa os dois níveis
+- `benchmark-agent` — usa os dois níveis
 - [[00-o-que-e-um-agente]] — introdução ao estado
 - [[03-langchain-patterns]] — Memory Types formais do LangChain

@@ -170,7 +170,7 @@ squad_pipeline = SequentialAgent(
 )
 ```
 
-Isso **é** a wave execution da spec do [[prompt-generator-squad]], expressa como
+Isso **é** a wave execution da spec do `prompt-generator-squad`, expressa como
 estrutura de objetos Python. A barreira entre waves não é um `asyncio.gather` —
 é o fato de que `wave_2` está depois de `wave_1` no `SequentialAgent`.
 
@@ -441,7 +441,7 @@ escreve agente → roda eval_set → score 0.45 → ajusta prompt → roda de no
 Evaluation transforma o desenvolvimento de agentes de arte em engenharia.
 
 **Padrão a extrair:** mesmo sem ADK, estruture seus agentes com um conjunto de
-casos de teste desde o início. Para o [[validation-auditor]]: pelo menos 3 casos
+casos de teste desde o início. Para o `validation-auditor`: pelo menos 3 casos
 (projeto forte / médio / fraco) com outputs de referência. Antes de alterar o
 prompt, valide que os 3 casos ainda produzem outputs dentro da faixa esperada.
 Isso é o mesmo que um suite de testes unitários — só que o "teste" é a qualidade
@@ -620,7 +620,7 @@ máximo de iterações, e logging de por que cada tentativa falhou.
 2. Como `session.state` difere do histórico de mensagens (`session.events`)?
    O `project_state.json` do FounderLens é mais parecido com qual dos dois, e por quê?
 
-3. Como você expressaria a wave execution do [[prompt-generator-squad]] como árvore
+3. Como você expressaria a wave execution do `prompt-generator-squad` como árvore
    de composição ADK? Desenhe a estrutura (`SequentialAgent`, `ParallelAgent`, etc.)
 
 4. Você tem um `validation_auditor` funcionando. O founder reclama que o score
@@ -649,9 +649,9 @@ Inclui análise do módulo M7 (Prompts) do OpenSpec como competidor direto do De
 - [[max-iterations]] — `max_iterations` do `LoopAgent` é o mesmo guardrail
 - [[callbacks]] — `before_agent_callback` é onde você mede custo por agente
 - [[tool-description-as-prompt]] — docstring da tool ADK tem a mesma função
-- [[prompt-generator-squad]] — a wave execution que `ParallelAgent` + `SequentialAgent` modela
-- [[validation-auditor]] — candidato principal a Agent-as-Tool + EvalSet
-- [[benchmark-agent]] — candidato a ser chamado como `AgentTool` pelo auditor
+- `prompt-generator-squad` — a wave execution que `ParallelAgent` + `SequentialAgent` modela
+- `validation-auditor` — candidato principal a Agent-as-Tool + EvalSet
+- `benchmark-agent` — candidato a ser chamado como `AgentTool` pelo auditor
 - [[MOC-agentes]] — mapa completo do grafo
 
 ---

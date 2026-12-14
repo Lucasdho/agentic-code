@@ -669,10 +669,10 @@ Crie o repositório. Faça o Railway subir. Escreva o schema Pydantic do
 
 ## Relacionados
 
-- [[benchmark-agent]] — spec completa do primeiro agente a implementar
-- [[validation-auditor]] — o agente mais sofisticado, semana 3
-- [[development-auditor]] — o mais barato, semana 4
-- [[prompt-generator-squad]] — o mais complexo, semana 5+
+- `benchmark-agent` — spec completa do primeiro agente a implementar
+- `validation-auditor` — o agente mais sofisticado, semana 3
+- `development-auditor` — o mais barato, semana 4
+- `prompt-generator-squad` — o mais complexo, semana 5+
 - [[08-arquitetura-server-side]] — Railway + Supabase + Apple FM
 - [[PLANO-DE-ESTUDOS]] — o que foi estudado, por que, nessa ordem
 - [[MOC-agentes]] — mapa completo do grafo de conhecimento

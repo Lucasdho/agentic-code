@@ -333,7 +333,7 @@ implementado passo a passo.
 - [[tool-description-as-prompt]] — a descrição é um prompt para o LLM
 - [[react-pattern]] — o ciclo onde function calling acontece
 - [[loop-explicito-vs-abstraido]] — quem escreve o loop (você ou o framework)
-- [[benchmark-agent]] — ferramenta `busca_web` em uso real
+- `benchmark-agent` — ferramenta `busca_web` em uso real
 - [[MOC-agentes]] — mapa completo do grafo
 
 

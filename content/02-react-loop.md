@@ -443,7 +443,7 @@ Memory, Callbacks. Você vai reconhecer tudo que aprendeu aqui, com nomes formai
 - [[state-memoria]] — o `historico` (curto prazo) + `project_state.json` (longo prazo)
 - [[callbacks]] — o próximo passo: adicionar observabilidade a este loop
 - [[loop-explicito-vs-abstraido]] — por que este estilo é preferido no FounderLens
-- [[benchmark-agent]] — o agente completo construído neste doc
+- `benchmark-agent` — o agente completo construído neste doc
 - [[MOC-agentes]] — mapa completo do grafo
 
 

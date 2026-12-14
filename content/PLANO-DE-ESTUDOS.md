@@ -81,7 +81,7 @@ founderlens-specs/learning/
 │
 ├── REFERÊNCIAS DE PRODUTO E PLATAFORMA
 │   ├── 06-multica-openspec-map.md  ✅
-│   └── 07-apple-foundation-models.md   ⏳ (incorporado em 08)
+│   └── 07-apple-foundation-models.md   ✅ (incorporado em 08)
 │
 ├── ARQUITETURA  ← próximo passo crítico antes de codar
 │   └── 08-arquitetura-server-side.md   ✅

@@ -87,4 +87,4 @@ class MeuObserver(BaseCallbackHandler):
 - [[max-iterations]] — o dado mais importante para monitorar
 - [[03-langchain-patterns]] — callbacks formalizados no LangChain
 - [[loop-explicito-vs-abstraido]] — por que loop explícito facilita callbacks
-- [[benchmark-agent]] — primeiro agente que precisa de observabilidade
+- `benchmark-agent` — primeiro agente que precisa de observabilidade

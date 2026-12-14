@@ -83,7 +83,7 @@ Competência                  →  skill reutilizável versionada
 O Multica está resolvendo o problema do **compound knowledge**: agentes que ficam
 cada vez mais capazes ao longo do tempo no contexto do time.
 
-**Padrão a extrair:** o squad de [[prompt-generator-squad]] do FounderLens deveria
+**Padrão a extrair:** o squad de `prompt-generator-squad` do FounderLens deveria
 acumular skills da mesma forma. Cada prompt card gerado com sucesso para um tipo de
 história (autenticação, CRUD, integração de API) é um template que o squad pode
 reutilizar em projetos futuros. A biblioteca de prompts do Deliver v2 não é só
@@ -291,7 +291,7 @@ project_state/
 
 Versão 1 do produto lança. Founder quer adicionar feature X no v2. O input
 para o Develop não é uma spec nova — é um delta em relação ao `project_state.json`
-existente. O [[development-auditor]] já sabe o que existe e só auditoria a mudança.
+existente. O `development-auditor` já sabe o que existe e só auditoria a mudança.
 
 ### 4. Agnosticismo de LLM como princípio
 
@@ -355,8 +355,8 @@ a decisão arquitetural A/B/C do FounderLens.
 
 ## Relacionados
 
-- [[prompt-generator-squad]] — o Deliver do FounderLens, análogo ao que Multica executa
-- [[validation-auditor]] — fase que nem Multica nem OpenSpec tocam
+- `prompt-generator-squad` — o Deliver do FounderLens, análogo ao que Multica executa
+- `validation-auditor` — fase que nem Multica nem OpenSpec tocam
 - [[05-google-adk-patterns]] — os padrões de agente que implementam o que este doc descreve
 - [[PLANO-DE-ESTUDOS]] — a decisão arquitetural que este doc informa
 - [[MOC-agentes]] — mapa completo do grafo
